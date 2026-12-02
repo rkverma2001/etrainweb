@@ -18,6 +18,7 @@ import Navbar from "./components/navbar/Navbar";
 import AuthCard from "./components/auth/AuthCard";
 import { useAuth } from "./components/auth/AuthContext";
 import NotFound from "./pages/NotFound";
+const CertiportProctoring = lazy(() => import("./pages/Productpage/CertiportProctoring"));
 const Dashboard = lazy(() => import("./dashboard/Dashboard"));
 const Ibm = lazy(() => import("./components/courseCategory/Ibm"));
 const PartnerWithUs = lazy(() => import("./pages/PartnerWithUs"));
@@ -77,6 +78,7 @@ const App = () => {
       <Route path="/mcf" element={<Mcf />} />
       <Route path="/mos" element={<Mos />} />
       <Route path="/unity" element={<Unity />} />
+      <Route path="/certiport-proctoring" element={<CertiportProctoring />} />
       <Route path="/:courseId" element={<AdobeAbrocat />} />
       <Route path="/cart" element={<CartPage />} />
       <Route path="/dashboard" element={<Dashboard />} />

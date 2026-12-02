@@ -52,11 +52,14 @@ const ProductCard: React.FC<ProductCardProps> = ({
             className="
               w-full
               max-w-[220px]
+              aspect-square
               sm:w-36
               sm:h-36
               md:w-40
               md:h-40
-              object-cover
+              object-contain
+              bg-white
+              p-2
               rounded-xl
               border
             "
