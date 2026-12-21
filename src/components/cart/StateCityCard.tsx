@@ -276,6 +276,12 @@ const StateCityCard: React.FC<StateCityCardProps> = ({ couponCode = "" }) => {
         isDisabled={!selectedState}
       />
 
+      <p className="text-sm font-medium text-amber-900 leading-relaxed bg-amber-100 border border-amber-400 border-l-4 border-l-amber-500 rounded-lg px-3 py-2.5">
+        By making this payment, I agree to share the information provided above
+        strictly for purposes related to this product and expressly agree that
+        it shall not be used for any other purpose.
+      </p>
+
       <button
         onClick={handleBuyNow}
         disabled={loading}
